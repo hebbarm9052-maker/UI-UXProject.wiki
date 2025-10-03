@@ -7,3 +7,4 @@ Money and Finance:
     - Categorization / Management
 - Taxes
 
+In [Context], [Users] have [Challenge] because [Reason].
