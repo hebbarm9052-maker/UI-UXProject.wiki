@@ -4,6 +4,6 @@ Money and Finance:
 - Intro to Investment
 - Budgeting:
     - Money Tracking: Expenses - Income - Savings
-    - - Categorization / Management
+    - Categorization / Management
 - Taxes
 
