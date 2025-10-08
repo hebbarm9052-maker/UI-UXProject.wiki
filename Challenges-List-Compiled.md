@@ -12,3 +12,10 @@ Will
 * Inability to understand a paycheck/paystub, unable to identify deductions
 * Misconceptions about types of investing, such as Roth IRA, 401k, etc. 
 
+Top3 👍 
+
+* Excessive spending, instead of investing and spending wisely
+* Misconceptions about types of investing, such as Roth IRA, 401k, etc. 
+* Misconceptions,no introduction to taxes or government financial programs, inaccessibility to resources
+
+
