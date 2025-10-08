@@ -7,8 +7,8 @@ Lior
 - Misconceptions and no introduction to taxes or government financial programs
 
 Will
-* - Parents aren’t always able to teach their kids about finances
-* - Excessive spending, instead of investing and spending wisely
-* - Inability to understand a paycheck/paystub, unable to identify deductions
-* - Misconceptions about types of investing, such as Roth IRA, 401k, etc. 
+* Parents aren’t always able to teach their kids about finances
+* Excessive spending, instead of investing and spending wisely
+* Inability to understand a paycheck/paystub, unable to identify deductions
+* Misconceptions about types of investing, such as Roth IRA, 401k, etc. 
 
