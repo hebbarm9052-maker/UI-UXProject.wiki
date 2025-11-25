@@ -1,0 +1,4 @@
+-What immediately stands out to you?
+-How do you feel about the tabs on the top?
+-What do you think is trying to be prioritized?
+-How do you think it could be more presentable?
